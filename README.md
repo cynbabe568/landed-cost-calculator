@@ -15,6 +15,11 @@ A free, open-source, single-file web calculator for cross-border B2B trade. Ente
 - Air chargeable weight (max of gross vs volumetric at 167 kg/CBM) — 空运计费重量
 - USD → CNY conversion at your own rate — 按自填汇率换算人民币
 - English / 中文 UI toggle — 中英双语切换
+- Destination presets (US / EU / UK / Japan) with example duty & VAT rates — 多国税率预设（示例税率，需按 HS 编码核实）
+- Cost-composition donut chart (pure SVG, no libraries) — 成本构成环形图
+- Sensitivity analysis: freight ±20% and FX ±20% — 敏感性分析（运费/汇率 ±20%）
+- Multi-SKU comparison table with best-margin highlight — 多 SKU 对比
+- One-click quotation image export (PNG via canvas, no watermark) — 一键导出报价单图片（无水印）
 
 ## Formulas / 公式
 
